@@ -1,0 +1,54 @@
+digraph G {
+  graph [rankdir=LR, splines=true, nodesep=0.12, ranksep=0.55, fontname="Arial", bgcolor="white", pad=0.1, newrank=true];
+  node [shape=box, style="rounded,filled", fontname="Arial", fontsize=17, color="#3c4043", penwidth=0.8, fillcolor="#f1f3f4", fontcolor="#1f1f1f", margin="0.12,0.05", height=0.3];
+  edge [color="#9aa0a6", arrowsize=0.8, penwidth=1.3];
+  p0_daerah_mar2017 [label="Area poverty rate"];
+  pbi_pct_prov [label="Provincial PBI share"];
+  perdesaan [label="Rural residence"];
+  anak_laki [label="Male child"];
+  ibu_bekerja [label="Mother working"];
+  jml_art [label="Household size"];
+  kk_perempuan [label="Female household\nhead"];
+  pend_ibu_thn [label="Maternal education"];
+  umur_anak_bln [label="Child age"];
+  skor_kekayaan_nonwash [label="Wealth score"];
+  T_pbi [label="JKN PBI\nmembership", fillcolor="#dbe8f6", label="JKN PBI\nmembership (T)", fontname="Arial Bold"];
+  T_sanitasi [label="Improved sanitation"];
+  air_layak [label="Improved water\nsource"];
+  hambatan_biaya [label="Cost barrier"];
+  Y_diare [label="Diarrhea", fillcolor="#e6f2e3", label="Diarrhea (Y)", fontname="Arial Bold"];
+  { rank=same; p0_daerah_mar2017; pbi_pct_prov; perdesaan; }
+  { rank=same; anak_laki; ibu_bekerja; jml_art; kk_perempuan; pend_ibu_thn; umur_anak_bln; }
+  { rank=same; skor_kekayaan_nonwash; }
+  { rank=same; T_pbi; T_sanitasi; air_layak; hambatan_biaya; }
+  { rank=same; Y_diare; }
+  p0_daerah_mar2017 -> anak_laki [style=invis];
+  anak_laki -> skor_kekayaan_nonwash [style=invis];
+  skor_kekayaan_nonwash -> T_pbi [style=invis];
+  T_pbi -> Y_diare [style=invis];
+  skor_kekayaan_nonwash -> T_pbi;
+  pend_ibu_thn -> T_pbi;
+  perdesaan -> T_pbi;
+  skor_kekayaan_nonwash -> Y_diare;
+  pend_ibu_thn -> Y_diare;
+  perdesaan -> Y_diare;
+  pend_ibu_thn -> skor_kekayaan_nonwash;
+  perdesaan -> skor_kekayaan_nonwash;
+  p0_daerah_mar2017 -> T_pbi;
+  p0_daerah_mar2017 -> skor_kekayaan_nonwash;
+  T_pbi -> Y_diare [color="#1f1f1f", penwidth=2.6];
+  hambatan_biaya -> Y_diare;
+  skor_kekayaan_nonwash -> hambatan_biaya;
+  pbi_pct_prov -> T_pbi;
+  kk_perempuan -> T_pbi;
+  jml_art -> T_pbi;
+  ibu_bekerja -> T_pbi;
+  pend_ibu_thn -> ibu_bekerja;
+  T_sanitasi -> Y_diare;
+  skor_kekayaan_nonwash -> T_sanitasi;
+  air_layak -> Y_diare;
+  skor_kekayaan_nonwash -> air_layak;
+  umur_anak_bln -> Y_diare;
+  anak_laki -> Y_diare;
+  jml_art -> Y_diare;
+}

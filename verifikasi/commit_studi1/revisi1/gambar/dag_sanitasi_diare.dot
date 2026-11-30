@@ -1,0 +1,58 @@
+digraph G {
+  graph [rankdir=LR, splines=true, nodesep=0.12, ranksep=0.55, fontname="Arial", bgcolor="white", pad=0.1, newrank=true];
+  node [shape=box, style="rounded,filled", fontname="Arial", fontsize=17, color="#3c4043", penwidth=0.8, fillcolor="#f1f3f4", fontcolor="#1f1f1f", margin="0.12,0.05", height=0.3];
+  edge [color="#9aa0a6", arrowsize=0.8, penwidth=1.3];
+  cuci_tangan_klaster_lo [label="Cluster handwashing\ncoverage"];
+  p0_daerah_mar2017 [label="Area poverty rate"];
+  perdesaan [label="Rural residence"];
+  sanitasi_klaster_lo [label="Cluster sanitation\ncoverage"];
+  anak_laki [label="Male child"];
+  pend_ibu_thn [label="Maternal education"];
+  umur_anak_bln [label="Child age"];
+  org_per_kamar [label="Crowding"];
+  punya_ternak [label="Livestock"];
+  skor_kekayaan_nonwash [label="Wealth score"];
+  T_sanitasi [label="Improved sanitation", fillcolor="#dbe8f6", label="Improved sanitation (T)", fontname="Arial Bold"];
+  air_layak [label="Improved water\nsource"];
+  cuci_tangan_dasar [label="Basic handwashing"];
+  olah_air_efektif [label="Water treatment"];
+  Y_diare [label="Diarrhea", fillcolor="#e6f2e3", label="Diarrhea (Y)", fontname="Arial Bold"];
+  { rank=same; cuci_tangan_klaster_lo; p0_daerah_mar2017; perdesaan; sanitasi_klaster_lo; }
+  { rank=same; anak_laki; pend_ibu_thn; umur_anak_bln; }
+  { rank=same; org_per_kamar; punya_ternak; skor_kekayaan_nonwash; }
+  { rank=same; T_sanitasi; air_layak; cuci_tangan_dasar; olah_air_efektif; }
+  { rank=same; Y_diare; }
+  cuci_tangan_klaster_lo -> anak_laki [style=invis];
+  anak_laki -> org_per_kamar [style=invis];
+  org_per_kamar -> T_sanitasi [style=invis];
+  T_sanitasi -> Y_diare [style=invis];
+  skor_kekayaan_nonwash -> T_sanitasi;
+  pend_ibu_thn -> T_sanitasi;
+  perdesaan -> T_sanitasi;
+  skor_kekayaan_nonwash -> Y_diare;
+  pend_ibu_thn -> Y_diare;
+  perdesaan -> Y_diare;
+  pend_ibu_thn -> skor_kekayaan_nonwash;
+  perdesaan -> skor_kekayaan_nonwash;
+  p0_daerah_mar2017 -> T_sanitasi;
+  p0_daerah_mar2017 -> skor_kekayaan_nonwash;
+  T_sanitasi -> Y_diare [color="#1f1f1f", penwidth=2.6];
+  skor_kekayaan_nonwash -> cuci_tangan_dasar;
+  pend_ibu_thn -> cuci_tangan_dasar;
+  cuci_tangan_dasar -> Y_diare;
+  sanitasi_klaster_lo -> T_sanitasi;
+  sanitasi_klaster_lo -> Y_diare;
+  perdesaan -> sanitasi_klaster_lo;
+  air_layak -> Y_diare;
+  skor_kekayaan_nonwash -> air_layak;
+  perdesaan -> air_layak;
+  olah_air_efektif -> Y_diare;
+  pend_ibu_thn -> olah_air_efektif;
+  punya_ternak -> Y_diare;
+  perdesaan -> punya_ternak;
+  org_per_kamar -> Y_diare;
+  skor_kekayaan_nonwash -> org_per_kamar;
+  umur_anak_bln -> Y_diare;
+  anak_laki -> Y_diare;
+  cuci_tangan_klaster_lo -> cuci_tangan_dasar;
+}

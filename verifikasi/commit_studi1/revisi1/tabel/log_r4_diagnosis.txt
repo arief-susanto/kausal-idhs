@@ -1,0 +1,42 @@
+                                       tahap      n
+0  kelahiran hidup 5 tahun sebelum wawancara  17848
+1         anak masih hidup dengan data diare  17155
+2      kasus lengkap pada semua variabel DAG  16232
+        kelompok      n  diare_pct  perdesaan_pct  kekayaan_rerata  pend_ibu_rerata
+0        lengkap  16232  14.161937      51.256762         0.306200         9.955049
+1  tidak lengkap    923  14.428132      57.092448        -0.318986         9.956697
+                        sensitivitas      n        RD     RD_lo     RD_hi
+0             kasus lengkap (naskah)  16232 -0.035099 -0.057438 -0.012759
+1  kode 'lainnya' (96) = tidak layak  16240 -0.035086 -0.057432 -0.012740
+2  IPCW (bobot x 1/P(kasus lengkap))  16232 -0.034685 -0.057028 -0.012342
+prediktor IPCW:
+['perdesaan', 'umur_anak_bln', 'anak_laki', 'Y_diare', 'kembar', 'urutan_lahir', 'kk_perempuan', 'jml_art']
+sanitasi_diare n = 16232 | Z = 13
+  g-computation, efek utama (naskah)                         -0.0194 [-0.0358; -0.0007]
+  g-computation, interaksi T x Z                             -0.0283 [-0.0473; -0.0077]
+  g-computation, spline + interaksi T x Z                    -0.0238 [-0.0501; +0.0013]
+  IPW, kecenderungan efek utama                              -0.0362 [-0.0600; -0.0166]
+  IPW, kecenderungan spline                                  -0.0347 [-0.0605; -0.0101]
+  AIPW tanpa cross-fitting, efek utama (naskah)              -0.0338 [-0.0591; -0.0098]
+  AIPW tanpa cross-fitting, tanpa pemangkasan                -0.0335 [-0.0542; -0.0100]
+  AIPW tanpa cross-fitting, spline + interaksi               -0.0338 [-0.0576; -0.0087]
+  AIPW cross-fitting, logistik efek utama (M0-M6)            -0.0351 [-0.0574; -0.0128]
+  AIPW cross-fitting, spline + interaksi (pemodel fleksibel) -0.0359 [-0.0607; -0.0112]
+pbi_diare n = 16508 | Z = 13
+  g-computation, efek utama (naskah)                         +0.0194 [+0.0029; +0.0356]
+  g-computation, interaksi T x Z                             +0.0222 [+0.0063; +0.0381]
+  g-computation, spline + interaksi T x Z                    +0.0227 [+0.0051; +0.0412]
+  IPW, kecenderungan efek utama                              +0.0257 [+0.0110; +0.0422]
+  IPW, kecenderungan spline                                  +0.0263 [+0.0104; +0.0447]
+  AIPW tanpa cross-fitting, efek utama (naskah)              +0.0246 [+0.0047; +0.0387]
+  AIPW tanpa cross-fitting, tanpa pemangkasan                +0.0249 [+0.0097; +0.0401]
+  AIPW tanpa cross-fitting, spline + interaksi               +0.0255 [+0.0074; +0.0454]
+  AIPW cross-fitting, logistik efek utama (M0-M6)            +0.0244 [+0.0070; +0.0419]
+  AIPW cross-fitting, spline + interaksi (pemodel fleksibel) +0.0242 [+0.0035; +0.0448]
+         analisis model_kecenderungan  ps_min_T1  ps_maks_T0  pct_ps_lt_005  pct_ps_gt_095    ps_q01    ps_q99       ess_T1       ess_T0     n_T1     n_T0  smd_maks           smd_maks_var  smd_kekayaan
+0  sanitasi_diare          efek utama   0.025738    0.989113       1.121242      16.122474  0.046979  0.982060  5114.443965  1129.532697  11777.0   4455.0  0.110666  skor_kekayaan_nonwash      0.110666
+1  sanitasi_diare              spline   0.039059    0.996465       0.659192      19.184327  0.057911  0.991763  5425.843047   811.031133  11777.0   4455.0  0.059281  skor_kekayaan_nonwash      0.059281
+2  sanitasi_diare    tanpa pembobotan        NaN         NaN            NaN            NaN       NaN       NaN          NaN          NaN      NaN      NaN  1.189302    sanitasi_klaster_lo      0.993776
+0       pbi_diare          efek utama   0.053798    0.916565       0.060577       0.000000  0.072167  0.784372  2411.164868  7325.095647   5368.0  11140.0  0.031377  skor_kekayaan_nonwash     -0.031377
+1       pbi_diare              spline   0.028350    0.904429       2.217107       0.000000  0.039407  0.775680  1865.672485  7297.107694   5368.0  11140.0  0.032973           kk_perempuan      0.024715
+2       pbi_diare    tanpa pembobotan        NaN         NaN            NaN            NaN       NaN       NaN          NaN          NaN      NaN      NaN  0.564626  skor_kekayaan_nonwash     -0.564626

@@ -1,0 +1,49 @@
+ICC 0.05: 610 detik
+             uji  efek  naif (B2)  terkoreksi orde 2
+  biner 2×2, S=∅  0.00      0.062              0.056
+ 3×3 (df 4), S=∅  0.00      0.057              0.045
+biner 2×2, S={z}  0.00      0.056              0.055
+    kontinu, S=∅  0.00      0.062              0.056
+  kontinu, S={z}  0.00      0.063              0.056
+  biner 2×2, S=∅  0.05      0.980              0.905
+ 3×3 (df 4), S=∅  0.05      0.988              0.921
+biner 2×2, S={z}  0.05      0.848              0.668
+    kontinu, S=∅  0.05      1.000              1.000
+  kontinu, S={z}  0.05      1.000              1.000
+ICC 0.15: 690 detik
+             uji  efek  naif (B2)  terkoreksi orde 2
+  biner 2×2, S=∅  0.00      0.049              0.041
+ 3×3 (df 4), S=∅  0.00      0.052              0.053
+biner 2×2, S={z}  0.00      0.049              0.049
+    kontinu, S=∅  0.00      0.066              0.035
+  kontinu, S={z}  0.00      0.065              0.036
+  biner 2×2, S=∅  0.05      0.972              0.883
+ 3×3 (df 4), S=∅  0.05      0.983              0.897
+biner 2×2, S={z}  0.05      0.849              0.650
+    kontinu, S=∅  0.05      1.000              0.995
+  kontinu, S={z}  0.05      1.000              0.995
+ICC 0.4: 711 detik
+             uji  efek  naif (B2)  terkoreksi orde 2
+  biner 2×2, S=∅  0.00      0.112              0.047
+ 3×3 (df 4), S=∅  0.00      0.116              0.051
+biner 2×2, S={z}  0.00      0.104              0.048
+    kontinu, S=∅  0.00      0.196              0.044
+  kontinu, S={z}  0.00      0.198              0.045
+  biner 2×2, S=∅  0.05      0.950              0.764
+ 3×3 (df 4), S=∅  0.05      0.961              0.786
+biner 2×2, S={z}  0.05      0.821              0.568
+    kontinu, S=∅  0.05      1.000              0.933
+  kontinu, S={z}  0.05      1.000              0.934
+ICC 0.7: 710 detik
+             uji  efek  naif (B2)  terkoreksi orde 2
+  biner 2×2, S=∅  0.00      0.273              0.045
+ 3×3 (df 4), S=∅  0.00      0.381              0.046
+biner 2×2, S={z}  0.00      0.274              0.058
+    kontinu, S=∅  0.00      0.407              0.052
+  kontinu, S={z}  0.00      0.408              0.051
+  biner 2×2, S=∅  0.05      0.898              0.487
+ 3×3 (df 4), S=∅  0.05      0.912              0.506
+biner 2×2, S={z}  0.05      0.790              0.347
+    kontinu, S=∅  0.05      0.964              0.668
+  kontinu, S={z}  0.05      0.964              0.668
+n = 16232 | PSU = 1952
