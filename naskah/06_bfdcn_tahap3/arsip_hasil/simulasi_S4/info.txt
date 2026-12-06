@@ -1,0 +1,2 @@
+skenario=S4 (efek acak PSU pada outcome) R=500 n=4000 sk={'koef': (2.5, -2.0, 1.5, 0.5), 'outcome': 'linear', 'icc': 0.5, 'n': 4000, 'ket': 'efek acak PSU pada outcome'} alpha=0.05 h=0.5 benih=[2017, crc32('bfdcn3:simulasi:S4')]
+nilai benar: {'ATE': 0.12591575061454605, 'theta_crump': 0.11894728230261527, 'theta_ato': 0.1187569515155482, 'theta_h': 0.11903596094967074, 'e_lebih_095': 0.2448115, 'e_kurang_005': 0.16506}

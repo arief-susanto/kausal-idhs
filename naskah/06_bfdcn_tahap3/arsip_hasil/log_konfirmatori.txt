@@ -1,0 +1,42 @@
+mulai Sat Dec  5 20:09:59 UTC 2026
+BFDCN3-SIM[S1] R=500 n=4000 e>0,95=13.0% e<0,05=5.6% ATE=0.1312 theta_h=0.1241 theta_crump=0.1239 theta_ato=0.1223
+BFDCN3-SIM[S1] AIPW tanpa pangkas                         bias=+0.0117 SD=0.0605 RMSE=0.0616 SE=0.0548 cakupan=95.8% porsi=100%
+BFDCN3-SIM[S1] AIPW pangkas persentil 1-99 (CommIT)       bias=+0.0103 SD=0.0507 RMSE=0.0517 SE=0.0481 cakupan=95.2% porsi=100%
+BFDCN3-SIM[S1] Trimming Crump [alpha, 1-alpha]            bias=-0.0000 SD=0.0226 RMSE=0.0226 SE=0.0231 cakupan=94.8% porsi=78%
+BFDCN3-SIM[S1] Bobot overlap e(1-e) (ATO)                 bias=-0.0009 SD=0.0196 RMSE=0.0196 SE=0.0199 cakupan=96.4% porsi=14%
+BFDCN3-SIM[S1] BFDCN tahap 3 (overlap fuzzy, h tetap)     bias=-0.0012 SD=0.0213 RMSE=0.0213 SE=0.0218 cakupan=96.2% porsi=77%
+BFDCN3-SIM[S1] BFDCN tahap 3 (overlap fuzzy, posterior)   bias=+0.0002 SD=0.0210 RMSE=0.0210 SE=0.0217 cakupan=96.0% porsi=77%
+BFDCN3-SIM[S2] R=500 n=4000 e>0,95=24.4% e<0,05=16.5% ATE=0.1313 theta_h=0.1241 theta_crump=0.1240 theta_ato=0.1238
+BFDCN3-SIM[S2] AIPW tanpa pangkas                         bias=+0.0021 SD=0.0979 RMSE=0.0978 SE=0.0890 cakupan=97.2% porsi=100%
+BFDCN3-SIM[S2] AIPW pangkas persentil 1-99 (CommIT)       bias=+0.0021 SD=0.0979 RMSE=0.0978 SE=0.0890 cakupan=97.2% porsi=100%
+BFDCN3-SIM[S2] Trimming Crump [alpha, 1-alpha]            bias=+0.0023 SD=0.0275 RMSE=0.0276 SE=0.0281 cakupan=95.6% porsi=57%
+BFDCN3-SIM[S2] Bobot overlap e(1-e) (ATO)                 bias=+0.0006 SD=0.0221 RMSE=0.0221 SE=0.0237 cakupan=96.0% porsi=10%
+BFDCN3-SIM[S2] BFDCN tahap 3 (overlap fuzzy, h tetap)     bias=+0.0006 SD=0.0251 RMSE=0.0251 SE=0.0262 cakupan=95.4% porsi=57%
+BFDCN3-SIM[S2] BFDCN tahap 3 (overlap fuzzy, posterior)   bias=+0.0012 SD=0.0248 RMSE=0.0248 SE=0.0258 cakupan=94.2% porsi=57%
+BFDCN3-SIM[S2] BFDCN tahap 3 posterior (alpha=0.05, h=0.25) bias=+0.0012 SD=0.0249 RMSE=0.0249 SE=0.0259 cakupan=94.6% porsi=57%
+BFDCN3-SIM[S2] BFDCN tahap 3 posterior (alpha=0.05, h=1)  bias=+0.0014 SD=0.0252 RMSE=0.0252 SE=0.0262 cakupan=95.4% porsi=56%
+BFDCN3-SIM[S2] BFDCN tahap 3 posterior (alpha=0.1, h=0.25) bias=+0.0007 SD=0.0227 RMSE=0.0227 SE=0.0243 cakupan=95.8% porsi=45%
+BFDCN3-SIM[S2] BFDCN tahap 3 posterior (alpha=0.1, h=0.5) bias=+0.0008 SD=0.0225 RMSE=0.0225 SE=0.0241 cakupan=96.0% porsi=45%
+BFDCN3-SIM[S2] BFDCN tahap 3 posterior (alpha=0.1, h=1)   bias=+0.0010 SD=0.0228 RMSE=0.0228 SE=0.0242 cakupan=96.2% porsi=43%
+BFDCN3-SIM[S3] R=500 n=4000 e>0,95=24.5% e<0,05=16.5% ATE=0.1131 theta_h=0.1089 theta_crump=0.1089 theta_ato=0.1090
+BFDCN3-SIM[S3] AIPW tanpa pangkas                         bias=-0.0135 SD=0.1127 RMSE=0.1134 SE=0.0938 cakupan=96.6% porsi=100%
+BFDCN3-SIM[S3] AIPW pangkas persentil 1-99 (CommIT)       bias=-0.0135 SD=0.1127 RMSE=0.1134 SE=0.0938 cakupan=96.6% porsi=100%
+BFDCN3-SIM[S3] Trimming Crump [alpha, 1-alpha]            bias=+0.0016 SD=0.0269 RMSE=0.0269 SE=0.0277 cakupan=95.6% porsi=57%
+BFDCN3-SIM[S3] Bobot overlap e(1-e) (ATO)                 bias=+0.0008 SD=0.0212 RMSE=0.0212 SE=0.0231 cakupan=96.0% porsi=10%
+BFDCN3-SIM[S3] BFDCN tahap 3 (overlap fuzzy, h tetap)     bias=+0.0014 SD=0.0237 RMSE=0.0237 SE=0.0259 cakupan=97.0% porsi=57%
+BFDCN3-SIM[S3] BFDCN tahap 3 (overlap fuzzy, posterior)   bias=+0.0008 SD=0.0231 RMSE=0.0231 SE=0.0252 cakupan=96.8% porsi=57%
+BFDCN3-SIM[S4] R=500 n=4000 e>0,95=24.5% e<0,05=16.5% ATE=0.1259 theta_h=0.1190 theta_crump=0.1189 theta_ato=0.1188
+BFDCN3-SIM[S4] AIPW tanpa pangkas                         bias=+0.0033 SD=0.0938 RMSE=0.0938 SE=0.0877 cakupan=96.2% porsi=100%
+BFDCN3-SIM[S4] AIPW pangkas persentil 1-99 (CommIT)       bias=+0.0033 SD=0.0938 RMSE=0.0938 SE=0.0877 cakupan=96.2% porsi=100%
+BFDCN3-SIM[S4] Trimming Crump [alpha, 1-alpha]            bias=+0.0003 SD=0.0270 RMSE=0.0270 SE=0.0285 cakupan=95.2% porsi=57%
+BFDCN3-SIM[S4] Bobot overlap e(1-e) (ATO)                 bias=-0.0016 SD=0.0221 RMSE=0.0221 SE=0.0239 cakupan=95.4% porsi=10%
+BFDCN3-SIM[S4] BFDCN tahap 3 (overlap fuzzy, h tetap)     bias=-0.0018 SD=0.0243 RMSE=0.0243 SE=0.0265 cakupan=96.2% porsi=57%
+BFDCN3-SIM[S4] BFDCN tahap 3 (overlap fuzzy, posterior)   bias=-0.0013 SD=0.0241 RMSE=0.0241 SE=0.0261 cakupan=96.2% porsi=57%
+BFDCN3-SIM[S5] R=500 n=2000 e>0,95=24.4% e<0,05=16.5% ATE=0.1312 theta_h=0.1241 theta_crump=0.1240 theta_ato=0.1238
+BFDCN3-SIM[S5] AIPW tanpa pangkas                         bias=+0.0100 SD=0.1503 RMSE=0.1505 SE=0.1278 cakupan=97.2% porsi=100%
+BFDCN3-SIM[S5] AIPW pangkas persentil 1-99 (CommIT)       bias=+0.0100 SD=0.1503 RMSE=0.1505 SE=0.1278 cakupan=97.2% porsi=100%
+BFDCN3-SIM[S5] Trimming Crump [alpha, 1-alpha]            bias=+0.0027 SD=0.0419 RMSE=0.0419 SE=0.0411 cakupan=93.8% porsi=56%
+BFDCN3-SIM[S5] Bobot overlap e(1-e) (ATO)                 bias=-0.0014 SD=0.0343 RMSE=0.0343 SE=0.0344 cakupan=94.8% porsi=10%
+BFDCN3-SIM[S5] BFDCN tahap 3 (overlap fuzzy, h tetap)     bias=-0.0011 SD=0.0369 RMSE=0.0369 SE=0.0381 cakupan=95.4% porsi=56%
+BFDCN3-SIM[S5] BFDCN tahap 3 (overlap fuzzy, posterior)   bias=-0.0003 SD=0.0367 RMSE=0.0367 SE=0.0379 cakupan=96.0% porsi=56%
+selesai Sat Dec  5 23:39:46 UTC 2026 kode 0

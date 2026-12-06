@@ -84,6 +84,9 @@ Tanpa tampilan (mis. untuk run panjang bootstrap 1000):
 | laporan.py | Laporan Word (.docx) menu Baseline dan N1–N3: tabel, grafik, uji galat tipe I, rangkuman proses, narasi |
 | sol_dag.py | Menu SOL-DAG: MLC v2 -> skeleton terkoreksi desain -> TO-DAG -> AIPW dengan pemisahan sampel per PSU, + ablasi |
 | benchmark.py | Menu Benchmark: SCM semi-sintetik dari IDHS (graf benar diketahui, desain klaster dipertahankan), SHD/SID/RMSE/cakupan/galat uji, uji H1-H5 |
+| bfdcn.py | BFDCN tahap 1 (rumus asli) dan tahap 2 (koreksi: residual, normalisasi bobot fuzzy, cross-fitting PSU-dalam-strata, SE desain) + baseline DAG-SCM/do-calculus/DML; `python main.py bfdcn` / `bfdcn_sim` |
+| bfdcn_overlap.py | BFDCN tahap 3: bobot overlap fuzzy w = P(α < e < 1 − α ∣ data) dari posterior propensitas; `python main.py bfdcn3` / `bfdcn3_sim` / `bfdcn3_sens`. Protokol konfirmatori terkunci OTS dan hasilnya: [naskah/06_bfdcn_tahap3/](naskah/06_bfdcn_tahap3/) |
+| laporan_bfdcn.py | Laporan Word BFDCN & baseline (`python main.py bfdcn_laporan`) |
 | narasi.py | Rangkuman proses & narasi otomatis (Bahasa Indonesia) untuk setiap menu |
 | app.py | Tampilan Streamlit (menu kiri, proses kanan) |
 | main.py | Pembuka tampilan + perintah tanpa tampilan + log ringkasan |

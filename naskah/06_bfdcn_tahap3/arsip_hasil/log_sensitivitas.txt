@@ -1,0 +1,19 @@
+BFDCN3-SENS[sanitasi_diare] e=rff      e>0,95=25.8% theta_h=-0.0213 [-0.0445,+0.0020] porsi=72%
+BFDCN3-SENS[sanitasi_diare] e=logistik e>0,95=18.0% theta_h=-0.0266 [-0.0479,-0.0053] porsi=80%
+BFDCN3-SENS[sanitasi_diare] e=spline   e>0,95=21.1% theta_h=-0.0251 [-0.0463,-0.0039] porsi=77%
+BFDCN3-SENS[pbi_diare] e=rff      e>0,95=0.0% theta_h=+0.0233 [+0.0047,+0.0418] porsi=95%
+BFDCN3-SENS[pbi_diare] e=logistik e>0,95=0.0% theta_h=+0.0255 [+0.0082,+0.0428] porsi=99%
+BFDCN3-SENS[pbi_diare] e=spline   e>0,95=0.0% theta_h=+0.0244 [+0.0065,+0.0422] porsi=96%
+BFDCN3-SENS[pbi_neonatal] e=rff      e>0,95=0.0% theta_h=-0.0008 [-0.0085,+0.0069] porsi=95%
+BFDCN3-SENS[pbi_neonatal] e=logistik e>0,95=0.0% theta_h=-0.0009 [-0.0074,+0.0056] porsi=99%
+BFDCN3-SENS[pbi_neonatal] e=spline   e>0,95=0.0% theta_h=-0.0007 [-0.0075,+0.0061] porsi=97%
+BFDCN3-SENS[fasilitas_neonatal] e=rff      e>0,95=43.6% theta_h=+0.0004 [-0.0070,+0.0078] porsi=57%
+BFDCN3-SENS[fasilitas_neonatal] e=logistik e>0,95=35.3% theta_h=-0.0001 [-0.0074,+0.0072] porsi=64%
+BFDCN3-SENS[fasilitas_neonatal] e=spline   e>0,95=43.5% theta_h=+0.0002 [-0.0072,+0.0076] porsi=58%
+BFDCN3-SENS[sanitasi_diare_ctps] e=rff      e>0,95=25.1% theta_h=-0.0213 [-0.0439,+0.0013] porsi=73%
+BFDCN3-SENS[sanitasi_diare_ctps] e=logistik e>0,95=16.9% theta_h=-0.0265 [-0.0477,-0.0054] porsi=80%
+BFDCN3-SENS[sanitasi_diare_ctps] e=spline   e>0,95=20.5% theta_h=-0.0244 [-0.0453,-0.0034] porsi=78%
+BFDCN3-SENS[pbi_diare_biaya] e=rff      e>0,95=0.0% theta_h=+0.0239 [+0.0052,+0.0427] porsi=95%
+BFDCN3-SENS[pbi_diare_biaya] e=logistik e>0,95=0.0% theta_h=+0.0256 [+0.0084,+0.0428] porsi=99%
+BFDCN3-SENS[pbi_diare_biaya] e=spline   e>0,95=0.0% theta_h=+0.0252 [+0.0072,+0.0433] porsi=96%
+kode 0

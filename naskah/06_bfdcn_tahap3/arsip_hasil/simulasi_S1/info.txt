@@ -1,0 +1,2 @@
+skenario=S1 (overlap sedang (mirip IDHS)) R=500 n=4000 sk={'koef': (1.5, -1.2, 1.0, 0.5), 'outcome': 'linear', 'icc': 0.0, 'n': 4000, 'ket': 'overlap sedang (mirip IDHS)'} alpha=0.05 h=0.5 benih=[2017, crc32('bfdcn3:simulasi:S1')]
+nilai benar: {'ATE': 0.13121952497049383, 'theta_crump': 0.12391457588467336, 'theta_ato': 0.12227328230879635, 'theta_h': 0.12405097817501426, 'e_lebih_095': 0.129781, 'e_kurang_005': 0.0559745}

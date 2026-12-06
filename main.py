@@ -1,6 +1,6 @@
 """Titik masuk.
   python main.py            -> buka tampilan Streamlit di browser (menu di kiri, proses di kanan)
-  python main.py prep|eda|kausal|dag|baseline|sd_hybrid|to_dag|mlc_dag|sol|sol_v2|benchmark|narasi|laporan|semua [nama_analisis]   -> jalankan tanpa tampilan
+  python main.py prep|eda|kausal|dag|baseline|sd_hybrid|to_dag|mlc_dag|sol|sol_v2|benchmark|bfdcn|bfdcn_sim|bfdcn_laporan|bfdcn3|bfdcn3_sens|bfdcn3_sim|narasi|laporan|semua [nama_analisis]   -> jalankan tanpa tampilan
 Setiap langkah menambahkan ringkasan pendek ke hasil/RINGKASAN.txt.
 Untuk diskusi dengan AI, cukup tempelkan isi RINGKASAN.txt (hemat token)."""
 import subprocess
@@ -41,6 +41,25 @@ def main(step, nama=None):
     if step == "benchmark":
         import benchmark
         log(benchmark.run(prep.load(), nama or "sanitasi_diare"))
+    if step == "bfdcn":
+        import bfdcn
+        log(bfdcn.run(prep.load(), nama))
+    if step == "bfdcn_sim":
+        import bfdcn
+        log(bfdcn.simulasi())
+    if step == "bfdcn3":
+        import bfdcn_overlap
+        log(bfdcn_overlap.run(prep.load(), nama))
+    if step == "bfdcn3_sens":
+        import bfdcn_overlap
+        log(bfdcn_overlap.sensitivitas(prep.load(), nama))
+    if step == "bfdcn3_sim":
+        import bfdcn_overlap
+        for sk in ([nama] if nama else list(bfdcn_overlap.OV['skenario'])):
+            log(bfdcn_overlap.simulasi(sk))
+    if step == "bfdcn_laporan":
+        import laporan_bfdcn
+        print(f"Laporan Word ditulis ke {laporan_bfdcn.buat()}")
     if step == "laporan":
         import laporan
         for k in list(laporan.BAGIAN) + ["lengkap"]:
