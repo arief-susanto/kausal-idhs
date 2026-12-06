@@ -1,0 +1,4 @@
+# BFDCN tahap 3: berkas yang hash-nya dicatat (manifest berstempel OpenTimestamps, SHA256SUMS arsip)
+# disimpan byte demi byte tanpa konversi akhir baris, agar hash dan ots verify cocok di sistem apa pun.
+naskah/06_bfdcn_tahap3/MANIFEST_TAHAP3.txt -text
+naskah/06_bfdcn_tahap3/arsip_hasil/** -text
