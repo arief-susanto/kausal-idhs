@@ -18,6 +18,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24225837
     description: "Version DOI for v1.4"
+  - type: doi
+    value: 10.5281/zenodo.24885005
+    description: "Version DOI for v1.5"
 repository-code: "https://github.com/arief-susanto/kausal-idhs"
 keywords:
   - causal discovery
